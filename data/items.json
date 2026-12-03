@@ -1,5 +1,33 @@
 [
   {
+    "id": "ecgbook",
+    "title": "ECGbook.com",
+    "url": "https://www.ecgbook.com/",
+    "source_url": null,
+    "summary": "Free online ECG textbook in 21 sections: ECG basics, rhythms, blocks, pre-excitation, infarction, electrolyte and drug effects, wide complex tachycardia algorithms and pacemakers.",
+    "type": "website",
+    "tags": [
+      "ecg"
+    ],
+    "specialty": [
+      "cardiology"
+    ],
+    "maker": null,
+    "maker_url": null,
+    "clinician_built": false,
+    "pricing": "free",
+    "platforms": [
+      "web"
+    ],
+    "image": null,
+    "note": null,
+    "status": "active",
+    "added_at": "2026-12-03T15:57:16Z",
+    "updated_at": "2026-12-03T15:57:16Z",
+    "issue": 60,
+    "owner_contact": null
+  },
+  {
     "id": "pericardiocentesis-trainer",
     "title": "Pericardiocentesis Trainer",
     "url": "https://dramkm.netlify.app/images/uploads/pericardiocentesis-trainer.html",
