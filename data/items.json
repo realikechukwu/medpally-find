@@ -1,5 +1,34 @@
 [
   {
+    "id": "t-macs-decision-aid",
+    "title": "T-MACS Decision Aid Calculator",
+    "short_title": "T-MACS Decision Aid",
+    "url": "https://www.opicalc.com/calculators/cardiovascular/t-macs-decision-aid",
+    "source_url": null,
+    "summary": "Web calculator for the T-MACS (Troponin-only Manchester ACS) decision aid, used to estimate acute coronary syndrome risk in adults with suspected ACS. Clinician-reviewed; part of OpiCalc.",
+    "type": "calculator",
+    "tags": [
+      "acs"
+    ],
+    "specialty": [
+      "cardiology"
+    ],
+    "maker": "OpiCalc",
+    "maker_url": "https://www.opicalc.com",
+    "clinician_built": false,
+    "pricing": "unknown",
+    "platforms": [
+      "web"
+    ],
+    "image": null,
+    "note": null,
+    "status": "active",
+    "added_at": "2026-12-07T14:43:52Z",
+    "updated_at": "2026-12-07T14:43:52Z",
+    "issue": 61,
+    "owner_contact": null
+  },
+  {
     "id": "ecgbook",
     "title": "ECGbook.com",
     "url": "https://www.ecgbook.com/",
