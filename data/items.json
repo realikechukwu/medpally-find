@@ -1,5 +1,33 @@
 [
   {
+    "id": "6-second-ecg-practice",
+    "title": "6-Second ECG Practice",
+    "url": "https://www.decodemed.app/blog/6-second-ecg-rhythm-practice",
+    "source_url": null,
+    "summary": "ECG rhythm practice using rhythm strips, with answers.",
+    "type": "website",
+    "tags": [
+      "ecg"
+    ],
+    "specialty": [
+      "cardiology"
+    ],
+    "maker": "DecodeMed",
+    "maker_url": "https://www.decodemed.app",
+    "clinician_built": false,
+    "pricing": "unknown",
+    "platforms": [
+      "web"
+    ],
+    "image": null,
+    "note": null,
+    "status": "active",
+    "added_at": "2026-12-26T16:15:39Z",
+    "updated_at": "2026-12-26T16:15:39Z",
+    "issue": 66,
+    "owner_contact": null
+  },
+  {
     "id": "t-macs-decision-aid",
     "title": "T-MACS Decision Aid Calculator",
     "short_title": "T-MACS Decision Aid",
