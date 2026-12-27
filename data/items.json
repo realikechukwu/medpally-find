@@ -1,5 +1,35 @@
 [
   {
+    "id": "sprint-accord-bp-journal-club",
+    "title": "SPRINT vs ACCORD BP: Printable Journal Club Handout",
+    "short_title": "SPRINT vs ACCORD BP",
+    "url": "https://www.medical-digest.com/sprint-accord-journal-club",
+    "source_url": null,
+    "summary": "Printable journal-club handout comparing the SPRINT and ACCORD BP trials: populations and primary composite endpoints for systolic targets below 120 vs 140 mm Hg.",
+    "type": "website",
+    "tags": [
+      "general-cardiology"
+    ],
+    "specialty": [
+      "cardiology"
+    ],
+    "maker": "Medical Digest",
+    "maker_url": "https://www.medical-digest.com",
+    "clinician_built": false,
+    "pricing": "unknown",
+    "platforms": [
+      "web",
+      "pdf"
+    ],
+    "image": null,
+    "note": null,
+    "status": "active",
+    "added_at": "2026-12-27T10:09:39Z",
+    "updated_at": "2026-12-27T10:09:39Z",
+    "issue": 67,
+    "owner_contact": null
+  },
+  {
     "id": "6-second-ecg-practice",
     "title": "6-Second ECG Practice",
     "url": "https://www.decodemed.app/blog/6-second-ecg-rhythm-practice",
