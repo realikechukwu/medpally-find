@@ -1,5 +1,34 @@
 [
   {
+    "id": "excelrhythm-ecg-practice-test",
+    "title": "ExcelRhythm ECG Practice Test",
+    "short_title": "ExcelRhythm ECG Practice Test",
+    "url": "https://www.excelrhythm.com/ecg-practice-test.html",
+    "source_url": null,
+    "summary": "Free 5-question ECG practice test on synthetic rhythm strips with answers: heart rate, R–R intervals, rhythm regularity and PVC burden. Longer exams are in a Pro plan.",
+    "type": "website",
+    "tags": [
+      "ecg"
+    ],
+    "specialty": [
+      "cardiology"
+    ],
+    "maker": "ExcelRhythm",
+    "maker_url": "https://www.excelrhythm.com",
+    "clinician_built": false,
+    "pricing": "freemium",
+    "platforms": [
+      "web"
+    ],
+    "image": null,
+    "note": null,
+    "status": "active",
+    "added_at": "2026-12-28T12:11:32Z",
+    "updated_at": "2026-12-28T12:11:32Z",
+    "issue": 69,
+    "owner_contact": null
+  },
+  {
     "id": "sprint-accord-bp-journal-club",
     "title": "SPRINT vs ACCORD BP: Printable Journal Club Handout",
     "short_title": "SPRINT vs ACCORD BP",
