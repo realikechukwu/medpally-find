@@ -1,5 +1,35 @@
 [
   {
+    "id": "heart-murmur-audio-valve-simulator",
+    "title": "Heart murmur audio & valve simulator",
+    "short_title": "Heart Murmur Audio Lab",
+    "url": "https://medicalaiapp.com/resources/heart-murmur-audio",
+    "source_url": null,
+    "summary": "Free web lab with synthesized audio of normal heart sounds, AS, MR, AR and MS. Blind challenge mode, half-speed playback, valve motion animation and chest listening sites.",
+    "type": "tool",
+    "tags": [
+      "valve",
+      "general-cardiology"
+    ],
+    "specialty": [
+      "cardiology"
+    ],
+    "maker": "Medical AI",
+    "maker_url": "https://medicalaiapp.com",
+    "clinician_built": false,
+    "pricing": "freemium",
+    "platforms": [
+      "web"
+    ],
+    "image": null,
+    "note": null,
+    "status": "active",
+    "added_at": "2026-12-30T08:33:03Z",
+    "updated_at": "2026-12-30T08:33:03Z",
+    "issue": 70,
+    "owner_contact": null
+  },
+  {
     "id": "excelrhythm-ecg-practice-test",
     "title": "ExcelRhythm ECG Practice Test",
     "short_title": "ExcelRhythm ECG Practice Test",
