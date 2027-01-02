@@ -1,5 +1,35 @@
 [
   {
+    "id": "medpally-research-discovery",
+    "title": "MedPally research discovery",
+    "short_title": "MedPally Research",
+    "url": "https://app.medpally.com/",
+    "source_url": null,
+    "summary": "Weekly feed of new papers from the journals you follow, with a short AI summary of each abstract. Preselects cardiology journals by specialty; save papers for later.",
+    "type": "website",
+    "tags": [
+      "general-cardiology",
+      "ai"
+    ],
+    "specialty": [
+      "cardiology"
+    ],
+    "maker": "Marlo Solutions Ltd",
+    "maker_url": null,
+    "clinician_built": true,
+    "pricing": "free",
+    "platforms": [
+      "web"
+    ],
+    "image": null,
+    "note": null,
+    "status": "active",
+    "added_at": "2027-01-02T07:38:12Z",
+    "updated_at": "2027-01-02T07:38:12Z",
+    "issue": 71,
+    "owner_contact": null
+  },
+  {
     "id": "heart-murmur-audio-valve-simulator",
     "title": "Heart murmur audio & valve simulator",
     "short_title": "Heart Murmur Audio Lab",
